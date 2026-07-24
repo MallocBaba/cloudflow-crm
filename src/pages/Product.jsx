@@ -8,7 +8,7 @@ function Product() {
 
       <section className="product-hero">
         <div className="container">
-
+          <h1>Hello Amish</h1>
           <h1>Everything You Need to Manage Customers</h1>
 
           <p>
