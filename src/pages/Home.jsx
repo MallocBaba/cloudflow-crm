@@ -1,6 +1,7 @@
 import { FaArrowRight } from "react-icons/fa";
 import { FaChartLine, FaUsers, FaRobot } from "react-icons/fa";
 import { useEffect } from "react";
+import { Link } from "react-router-dom";
 
 function Home() {
   useEffect(() => {
@@ -19,9 +20,9 @@ function Home() {
             </p>
 
             <div className="hero-buttons">
-              <button className="btn">
-                Start Free Trial <FaArrowRight />
-              </button>
+              <Link to="/contact" className="btn">
+                Get Started <FaArrowRight />
+              </Link>
               <button className="btn-outline">Live Demo</button>
             </div>
           </div>
