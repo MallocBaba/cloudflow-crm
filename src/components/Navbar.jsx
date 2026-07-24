@@ -8,7 +8,11 @@ function Navbar() {
     <header className="navbar">
       <div className="container">
         <div className="logo">
-          <img src="/favicon.png" alt="CloudFlow CRM Logo" className="logo-img" />
+          <img
+            src="/favicon.png"
+            alt="CloudFlow CRM Logo"
+            className="logo-img"
+          />
           <span>CloudFlow CRM</span>
         </div>
 
@@ -40,8 +44,9 @@ function Navbar() {
             </li>
           </ul>
         </nav>
-
-        <button className="btn desktop-btn">Get Started</button>
+        <Link to="/contact" className="btn desktop-btn">
+          Get Started
+        </Link>
       </div>
     </header>
   );
