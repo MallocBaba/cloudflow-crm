@@ -10,15 +10,22 @@ function Footer() {
           />
           <h2>CloudFlow CRM</h2>
         </div>
-        {/* <img src="/favicon.png" alt="CloudFlow CRM Logo" className="logo-img" />
-        <h2>CloudFlow CRM</h2> */}
 
         <p>Helping businesses manage customers smarter.</p>
 
         <hr />
 
         <small>
-          © 2026 CloudFlow CRM | Built for Digital Heroes Training Task
+          © 2026 CloudFlow CRM | Built for{" "}
+          <a
+            href="https://digitalheroesco.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="footer-link"
+          >
+            Digital Heroes
+          </a>{" "}
+          Training Task
         </small>
       </div>
     </footer>
